@@ -11,4 +11,4 @@
 ![raw path](https://github.com/aditibalur-0407/PublicRepoBlobImages/raw/main/images/communitieslogo.png)
 
 ## 6d: raw.githubusercontent.com (control)
-![raw host](https://raw.githubusercontent.com/aditi-0407/PublicRepoBlobImages/main/images/communitieslogo.png)
+![raw host](https://raw.githubusercontent.com/aditibalur-0407/PublicRepoBlobImages/main/images/communitieslogo.png)
