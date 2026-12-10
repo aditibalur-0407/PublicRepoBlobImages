@@ -1,1 +1,14 @@
 # PublicRepoBlobImages
+
+
+## 6a: /blob/ URL (no flag)
+![blob](https://github.com/aditi-0407/PublicRepoBlobImages/blob/main/images/sample-logo.png)
+
+## 6b: /blob/ URL with ?raw=true
+![blob raw true](https://github.com/aditi-0407/PublicRepoBlobImages/blob/main/images/sample-logo.png?raw=true)
+
+## 6c: /raw/ URL on github.com
+![raw path](https://github.com/aditi-0407/PublicRepoBlobImages/raw/main/images/sample-logo.png)
+
+## 6d: raw.githubusercontent.com (control)
+![raw host](https://raw.githubusercontent.com/aditi-0407/PublicRepoBlobImages/main/images/sample-logo.png)
